@@ -19,7 +19,7 @@ public class FenetreGlissante {
         }
 
         final int MAXV = 100000;
-        int[] freq = new int[MAXV + 1]; // frequency array
+        int[] freq = new int[MAXV + 1];
         int distinct = 0;
 
         for (int i = 0; i < k; i++) {
