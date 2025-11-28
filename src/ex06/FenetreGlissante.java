@@ -31,23 +31,19 @@ public class FenetreGlissante {
 
         System.out.print(distinct);
 
-        // Slide the window across the array
         for (int i = k; i < n; i++) {
-            // Remove outgoing element
             int out = T[i - k];
             freq[out]--;
             if (freq[out] == 0) {
                 distinct--;
             }
 
-            // Add incoming element
             int in = T[i];
             freq[in]++;
             if (freq[in] == 1) {
                 distinct++;
             }
 
-            // Print the distinct count for current window
             System.out.print(" " + distinct);
         }
 

@@ -101,17 +101,20 @@ public class Rotation {
 
 
 
+        /*
         System.out.println("");
         rotate90ClockwiseInPlace(matrix);
         printMatrix(matrix);
+         */
 
 
-        /*
+
+
             System.out.println("");
         rotate90CounterClockwiseInPlace(matrix);
         printMatrix(matrix);
 
-        */
+
 
 
         /*
